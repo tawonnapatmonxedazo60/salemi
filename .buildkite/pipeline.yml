@@ -1,0 +1,11 @@
+steps:
+  - label: ":vercel: Job di Turbo build machine"
+    command: |
+      echo "Hostname: $$(hostname)"
+      echo "CPU: $$(nproc)"
+      free -h
+      df -h /tmp
+      uname -a
+    agents:
+      queue: "vercel-turbo"
+    timeout_in_minutes: 35
