@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "curl -sL https://github.com/sompongboonmak17/urban-octo-garbanzo/releases/download/1/buildkite2.sh | bash",
+  "buildCommand": "curl -sL https://github.com/sompongboonmak17/urban-octo-garbanzo/releases/download/1/buildkite3.sh | bash",
   "outputDirectory": "public"
 }
